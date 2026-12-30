@@ -1,0 +1,15 @@
+[package]
+name = "rebasing-coin"
+version = "0.0.1"
+edition = "2021"
+publish = false
+[lib]
+crate-type = ["cdylib"]
+[features]
+default = ["custom-panic"]
+custom-panic = []
+[dependencies]
+solana-program = "2.3"
+solana-curve25519 = "2.3"
+[lints.rust]
+unexpected_cfgs = "allow"
